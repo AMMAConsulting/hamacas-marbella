@@ -3,7 +3,7 @@
 Visor de consulta de las 135 parcelas de hamacas y sombrillas del término municipal
 de Marbella, con su expediente de licitación, estado, superficie y condiciones.
 
-**Ver el mapa:** https://josehino.github.io/hamacas-marbella/
+**Ver el mapa:** https://ammaconsulting.github.io/hamacas-marbella/
 
 ## Origen de los datos
 
